@@ -1,0 +1,12 @@
+@'
+Starting Nmap 7.98 ( https://nmap.org ) at 2025-09-22 20:25 +0530
+Nmap scan report for 192.168.29.28
+Host is up (0.0076s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT     STATE    SERVICE
+5060/tcp filtered sip
+MAC Address: 08:25:25:C9:17:CA (Xiaomi Communications)
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 8.87 seconds
+'@ | Set-Content -Path .\192.168.29.28_scan.txt -Encoding UTF8

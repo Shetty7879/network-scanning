@@ -1,0 +1,21 @@
+@'
+Starting Nmap 7.98 ( https://nmap.org ) at 2025-09-22 20:24 +0530
+Nmap scan report for reliance.reliance (192.168.29.1)
+Host is up (0.012s latency).
+MAC Address: F4:CA:E7:B6:95:2A (Arcadyan)
+Nmap scan report for 192.168.29.25
+Host is up (0.61s latency).
+MAC Address: AC:5A:14:A6:A8:1C (Samsung Electronics)
+Nmap scan report for 192.168.29.28
+Host is up (0.067s latency).
+MAC Address: 08:25:25:C9:17:CA (Xiaomi Communications)
+Nmap scan report for 192.168.29.222
+Host is up (0.22s latency).
+MAC Address: 1E:C3:3D:06:C2:FB (Unknown)
+Nmap scan report for 192.168.29.253
+Host is up (0.18s latency).
+MAC Address: 44:F5:3E:A5:19:74 (Earda Technologies)
+Nmap scan report for 192.168.29.195
+Host is up.
+Nmap done: 256 IP addresses (6 hosts up) scanned in 7.70 seconds
+'@ | Set-Content -Path .\devices.txt -Encoding UTF8

@@ -1,0 +1,48 @@
+@'
+Starting Nmap 7.98 ( https://nmap.org ) at 2025-09-22 20:31 +0530
+Nmap scan report for reliance.reliance (192.168.29.1)
+Host is up (0.024s latency).
+Not shown: 990 filtered tcp ports (no-response)
+PORT     STATE  SERVICE
+22/tcp   closed ssh
+53/tcp   open   domain
+80/tcp   open   http
+443/tcp  open   https
+1900/tcp open   upnp
+2869/tcp closed icslap
+7443/tcp open   oracleas-https
+8080/tcp open   http-proxy
+8200/tcp closed trivnet1
+8443/tcp open   https-alt
+MAC Address: F4:CA:E7:B6:95:2A (Arcadyan)
+
+Nmap scan report for 192.168.29.25
+Host is up (0.023s latency).
+All 1000 scanned ports on 192.168.29.25 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: AC:5A:14:A6:A8:1C (Samsung Electronics)
+
+Nmap scan report for 192.168.29.28
+Host is up (0.013s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT     STATE    SERVICE
+5060/tcp filtered sip
+MAC Address: 08:25:25:C9:17:CA (Xiaomi Communications)
+
+Nmap scan report for 192.168.29.253
+Host is up (0.026s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT     STATE SERVICE
+2869/tcp open  icslap
+MAC Address: 44:F5:3E:A5:19:74 (Earda Technologies)
+
+Nmap scan report for 192.168.29.195
+Host is up (0.00024s latency).
+Not shown: 997 closed tcp ports (reset)
+PORT    STATE SERVICE
+135/tcp open  msrpc
+139/tcp open  netbios-ssn
+445/tcp open  microsoft-ds
+
+Nmap done: 256 IP addresses (5 hosts up) scanned in 15.56 seconds
+'@ | Set-Content -Path .\network_ports.txt -Encoding UTF8

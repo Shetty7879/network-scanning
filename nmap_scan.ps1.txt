@@ -1,0 +1,28 @@
+# Nmap Network Scanning Script
+# This script scans the local network and individual devices
+
+# Network range
+$network = "192.168.29.0/24"
+
+# Folder to save results
+$scanFolder = "$env:USERPROFILE\Desktop\nmap_scans"
+if (!(Test-Path $scanFolder)) { New-Item -ItemType Directory -Path $scanFolder }
+
+# Full network scan (SYN scan)
+.\nmap.exe -sS $network -oN "$scanFolder\network_ports.txt"
+
+# Example: scan individual devices
+$devices = @(
+    "192.168.29.25",
+    "192.168.29.28",
+    "192.168.29.195",
+    "192.168.29.1",
+    "192.168.29.253"
+)
+
+foreach ($ip in $devices) {
+    $fileName = "$scanFolder\$($ip)_scan.txt"
+    Write-Host "Scanning $ip..."
+    .\nmap.exe -sS -sV -T4 $ip -oN $fileName
+}
+Write-Host "All scans completed. Results saved in $scanFolder"
